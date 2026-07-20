@@ -9,11 +9,11 @@
      les valeurs ci-dessous (les mêmes que dans admin.html).
      ═══════════════════════════════════════════════════════ */
   var CONFIG={
-    apiKey:"AIzaSyC6E339B7uj7OP5Ar0FsRHjIKOnhiuscR4",
-    authDomain:"sushiball.firebaseapp.com",
-    projectId:"sushiball",
-    messagingSenderId:"891422097707",
-    appId:"1:891422097707:web:7e72aba87e83cd84d5c56e"
+    apiKey:"AIzaSyANcGXSdDo1Ry08wkhR10wZ5-0zcqIrVMA",
+    authDomain:"sushiballmenumenu.firebaseapp.com",
+    projectId:"sushiballmenu",
+    messagingSenderId:"1058721128739",
+    appId:"1:1058721128739:web:7e72aba87e83cd84d5c56e"
   };
   function loadScript(src){return new Promise(function(res,rej){var s=document.createElement('script');s.src=src;s.onload=res;s.onerror=rej;document.head.appendChild(s);});}
 
