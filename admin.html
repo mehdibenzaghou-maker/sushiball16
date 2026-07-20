@@ -93,12 +93,12 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--cream);min-
 <!-- ═══ LOGIN SCREEN ═══ -->
 <div class="login-wrap" id="loginScreen">
   <div class="login-box">
-    <img src="https://pub-bedd07bf9a6c49d089ed853da4b9c7ef.r2.dev/sushiball%20logo.jpg" class="logo" alt="Sushiball">
+    <img src="https://pub-bedd07bf9a6c49d089ed853da4b9c7ef.r2.dev/sushiballmenu%20logo.jpg" class="logo" alt="Sushiball">
     <h1>Sushiball</h1>
     <p>Panneau d'administration</p>
     <div class="field">
       <label>Email</label>
-      <input type="email" id="login-email" placeholder="sushiball0707">
+      <input type="email" id="login-email" placeholder="sushiballmenu0707">
     </div>
     <div class="field">
       <label>Mot de passe</label>
@@ -149,12 +149,12 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--cream);min-
    ═══════════════════════════════════════════════════════ */
 /* ═══ CONFIG FIREBASE — remplacez par le nouveau projet pour séparer les deux sites ═══ */
 const firebaseConfig = {
-  apiKey: "AIzaSyC6E339B7uj7OP5Ar0FsRHjIKOnhiuscR4",
-  authDomain: "sushiball.firebaseapp.com",
-  projectId: "sushiball",
-  storageBucket: "sushiball.firebasestorage.app",
-  messagingSenderId: "891422097707",
-  appId: "1:891422097707:web:7e72aba87e83cd84d5c56e",
+  apiKey: "AIzaSyANcGXSdDo1Ry08wkhR10wZ5-0zcqIrVMA",
+  authDomain: "sushiballmenumenu.firebaseapp.com",
+  projectId: "sushiballmenu",
+  storageBucket: "sushiballmenu.firebasestorage.app",
+  messagingSenderId: "1058721128739",
+  appId: "1:1058721128739:web:7e72aba87e83cd84d5c56e",
   measurementId: "G-7N5F8C10RX"
 };
 
@@ -174,8 +174,8 @@ const DEFAULT_SETTINGS = {
   phone_sidi_fmt: "+213 541 00 75 75",
   addr_dely: "16 Rte Ain Allah, Dely Ibrahim 16000",
   addr_sidi: "Chem. Sidi Yahia, Hydra",
-  instagram: "https://www.instagram.com/sushiball.alger/",
-  instagram_handle: "@sushiball.alger",
+  instagram: "https://www.instagram.com/sushiballmenu.alger/",
+  instagram_handle: "@sushiballmenu.alger",
   hero_img: "https://pub-bedd07bf9a6c49d089ed853da4b9c7ef.r2.dev/ball1.jpg",
   about_img: "https://pub-bedd07bf9a6c49d089ed853da4b9c7ef.r2.dev/ball2.jpg",
   gal_1: "https://pub-bedd07bf9a6c49d089ed853da4b9c7ef.r2.dev/ball1.jpg",
@@ -264,7 +264,7 @@ const DEFAULT_MENU = {
   },
   "salades": {
     title: "Salades", dishes: [
-      {name:"Salade Sushiball",desc:"",price:1800,photo:"",glb:"salade%20sushiball.glb"},
+      {name:"Salade Sushiball",desc:"",price:1800,photo:"",glb:"salade%20sushiballmenu.glb"},
       {name:"Salade Mango",desc:"",price:1700,photo:"",glb:""},
       {name:"Salade Crispy-Crabe",desc:"",price:1400,photo:"",glb:"salade%20crispy%20crabe.glb"}
     ]
@@ -511,7 +511,7 @@ function doLogin() {
 
   if (!auth) {
     // Demo mode
-    if (email === 'sushiball0707@sushiball.com' && pass === 'alg070726') {
+    if (email === 'sushiballmenu0707@sushiballmenu.com' && pass === 'alg070726') {
       showDashboard({email});
     } else {
       err.textContent = "Firebase non configuré. Utilisez vos identifiants administrateur";
